@@ -1,0 +1,15 @@
+<div class="modal-backdrop">
+  <section
+    class="modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="result-modal-title"
+  >
+    <h2 id="result-modal-title">Game over</h2>
+    <p class="modal__winner">{{ winnerLabel() }}</p>
+    <p class="modal__score">Score: {{ result().playerScore }} - {{ result().computerScore }}</p>
+    <button class="modal__button" (click)="onRestartClick()" type="button">
+      Restart game
+    </button>
+  </section>
+</div>

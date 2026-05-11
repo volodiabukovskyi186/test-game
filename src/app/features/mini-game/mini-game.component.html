@@ -1,0 +1,36 @@
+<div class="mini-game">
+  <section class="mini-game__header">
+    <h1>Mini Game</h1>
+    <p>Click the yellow cell before the time runs out.</p>
+  </section>
+
+  <div class="mini-game__layout">
+    <div class="mini-game__side">
+      <app-game-controls
+        [timeLimit]="timeLimitMs()"
+        [errorMessage]="errorMessage()"
+        [isPlaying]="isPlaying()"
+        [canStart]="canStart()"
+        (timeLimitChanged)="onTimeLimitChange($event)"
+        (startClicked)="onStart()"
+        (stopClicked)="onStop()"
+      />
+
+      <app-score-board
+        [playerScore]="playerScore()"
+        [computerScore]="computerScore()"
+      />
+
+      <section class="mini-game__status" aria-label="Game status">
+        <span>Game status:</span>
+        <strong>{{ gameStatus() }}</strong>
+      </section>
+    </div>
+
+    <app-game-board [cells]="cells()" (cellSelected)="onCellSelected($event)" />
+  </div>
+
+  @if (result(); as gameResult) {
+    <app-result-modal [result]="gameResult" (restartClicked)="onRestart()" />
+  }
+</div>

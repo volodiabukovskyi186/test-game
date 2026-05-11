@@ -1,0 +1,7 @@
+<section class="board-card" aria-label="Mini-game board">
+  <div class="board" role="grid" aria-label="10 by 10 game grid">
+    @for (cell of cells(); track cell.id) {
+      <app-game-cell [cell]="cell" (cellPressed)="onCellSelected($event)" />
+    }
+  </div>
+</section>

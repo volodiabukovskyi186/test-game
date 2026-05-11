@@ -1,0 +1,19 @@
+:host {
+  display: block;
+  min-height: 100vh;
+}
+
+.app {
+  min-height: 100vh;
+  padding: 24px 16px;
+  background: #f3f4f6;
+}
+
+.app__content {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px;
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+}

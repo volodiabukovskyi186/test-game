@@ -1,0 +1,14 @@
+.board-card {
+  padding: 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+.board {
+  --cell-gap: 6px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--cell-gap);
+  width: min(100%, 600px);
+}

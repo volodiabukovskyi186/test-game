@@ -1,0 +1,12 @@
+<button
+  class="cell"
+  [class.cell--blue]="cell().status === 'blue'"
+  [class.cell--yellow]="cell().status === 'yellow'"
+  [class.cell--green]="cell().status === 'green'"
+  [class.cell--red]="cell().status === 'red'"
+  [attr.aria-label]="ariaLabel()"
+  [attr.aria-pressed]="cell().status === 'yellow'"
+  [disabled]="isDisabled()"
+  (click)="onClick()"
+  type="button"
+></button>

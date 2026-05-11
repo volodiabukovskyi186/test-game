@@ -1,0 +1,31 @@
+.scoreboard {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.scoreboard__item {
+  display: grid;
+  gap: 4px;
+  padding: 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+.scoreboard__item span {
+  color: #4b5563;
+}
+
+.scoreboard__item strong {
+  font-size: 28px;
+  line-height: 1;
+}
+
+.scoreboard__item--player {
+  border-color: #86efac;
+}
+
+.scoreboard__item--computer {
+  border-color: #fca5a5;
+}

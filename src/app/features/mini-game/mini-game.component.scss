@@ -1,0 +1,52 @@
+:host {
+  display: block;
+}
+
+.mini-game {
+  display: grid;
+  gap: 24px;
+}
+
+.mini-game__header h1 {
+  margin: 0;
+  font-size: 32px;
+}
+
+.mini-game__header p {
+  margin: 8px 0 0;
+  color: #4b5563;
+}
+
+.mini-game__layout {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.mini-game__side {
+  display: grid;
+  gap: 16px;
+}
+
+.mini-game__status {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  background: #ffffff;
+  text-transform: capitalize;
+}
+
+.mini-game__status span {
+  color: #4b5563;
+}
+
+@media (max-width: 900px) {
+  .mini-game__layout {
+    grid-template-columns: 1fr;
+  }
+}

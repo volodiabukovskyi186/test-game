@@ -1,0 +1,49 @@
+<section class="controls-card" aria-label="Game controls">
+  <div class="controls-card__header">
+    <h2>Controls</h2>
+    <div class="controls-card__actions">
+      <button
+        class="controls-card__button"
+        [disabled]="!canStart()"
+        (click)="onStartClick()"
+        type="button"
+      >
+        Start
+      </button>
+
+      <button
+        class="controls-card__button controls-card__button--secondary"
+        [disabled]="!isPlaying()"
+        (click)="onStopClick()"
+        type="button"
+      >
+        Stop
+      </button>
+    </div>
+  </div>
+
+  <label class="controls-card__field" for="time-limit">
+    <span>Time limit N (ms)</span>
+    <input
+      id="time-limit"
+      [value]="timeLimit()"
+      [disabled]="isPlaying()"
+      [attr.aria-invalid]="errorMessage() ? 'true' : 'false'"
+      [attr.aria-describedby]="errorMessage() ? 'time-limit-error' : null"
+      (input)="onTimeLimitChange($event)"
+      inputmode="numeric"
+      min="300"
+      max="10000"
+      step="100"
+      type="number"
+    />
+  </label>
+
+  <p class="controls-card__hint">Stop the game to change the time limit.</p>
+
+  @if (errorMessage()) {
+    <p id="time-limit-error" class="controls-card__error" aria-live="polite">
+      {{ errorMessage() }}
+    </p>
+  }
+</section>

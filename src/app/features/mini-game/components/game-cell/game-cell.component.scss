@@ -1,0 +1,43 @@
+:host {
+  display: block;
+  flex: 0 0 calc((100% - (9 * var(--cell-gap))) / 10);
+}
+
+.cell {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  border: 1px solid #9ca3af;
+  border-radius: 4px;
+  transition: background-color 0.15s ease;
+}
+
+.cell:focus-visible {
+  outline: 2px solid #111827;
+  outline-offset: 2px;
+}
+
+.cell--blue {
+  background: #2563eb;
+}
+
+.cell--yellow {
+  background: #facc15;
+  cursor: pointer;
+}
+
+.cell--yellow:hover,
+.cell--yellow:focus-visible {
+  opacity: 0.9;
+}
+
+.cell--green {
+  background: #22c55e;
+}
+
+.cell--red {
+  background: #ef4444;
+}
+
+.cell:disabled {
+  cursor: default;
+}
